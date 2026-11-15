@@ -24,7 +24,7 @@ font-family="Arial"
 font-size="18"
 fill="white">
 
-C++ - 28.1%
+C++ - 28.2%
 
 </text>
 
@@ -34,7 +34,7 @@ C++ - 28.1%
 x="230"
 y="72"
 height="16"
-width="112.4"
+width="112.8"
 rx="8"
 
 fill="#02569B"
@@ -49,7 +49,7 @@ font-family="Arial"
 font-size="18"
 fill="white">
 
-CMake - 21.0%
+CMake - 21.1%
 
 </text>
 
@@ -59,7 +59,7 @@ CMake - 21.0%
 x="230"
 y="117"
 height="16"
-width="84.0"
+width="84.4"
 rx="8"
 
 fill="#02569B"
@@ -74,7 +74,7 @@ font-family="Arial"
 font-size="18"
 fill="white">
 
-Dart - 20.6%
+Dart - 20.9%
 
 </text>
 
@@ -84,7 +84,7 @@ Dart - 20.6%
 x="230"
 y="162"
 height="16"
-width="82.4"
+width="83.6"
 rx="8"
 
 fill="#02569B"
@@ -99,7 +99,7 @@ font-family="Arial"
 font-size="18"
 fill="white">
 
-JavaScript - 14.9%
+JavaScript - 14.7%
 
 </text>
 
@@ -109,7 +109,7 @@ JavaScript - 14.9%
 x="230"
 y="207"
 height="16"
-width="59.6"
+width="58.8"
 rx="8"
 
 fill="#02569B"
@@ -124,7 +124,7 @@ font-family="Arial"
 font-size="18"
 fill="white">
 
-HTML - 5.2%
+HTML - 5.1%
 
 </text>
 
@@ -134,7 +134,7 @@ HTML - 5.2%
 x="230"
 y="252"
 height="16"
-width="20.8"
+width="20.4"
 rx="8"
 
 fill="#02569B"
@@ -149,7 +149,7 @@ font-family="Arial"
 font-size="18"
 fill="white">
 
-Blade - 2.9%
+Blade - 2.8%
 
 </text>
 
@@ -159,7 +159,7 @@ Blade - 2.9%
 x="230"
 y="297"
 height="16"
-width="11.6"
+width="11.2"
 rx="8"
 
 fill="#02569B"
