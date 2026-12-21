@@ -24,7 +24,7 @@ font-family="Arial"
 font-size="18"
 fill="white">
 
-C++ - 25.7%
+C++ - 25.6%
 
 </text>
 
@@ -34,7 +34,7 @@ C++ - 25.7%
 x="230"
 y="72"
 height="16"
-width="102.8"
+width="102.4"
 rx="8"
 
 fill="#02569B"
@@ -49,7 +49,7 @@ font-family="Arial"
 font-size="18"
 fill="white">
 
-CMake - 19.3%
+CMake - 19.2%
 
 </text>
 
@@ -59,7 +59,7 @@ CMake - 19.3%
 x="230"
 y="117"
 height="16"
-width="77.2"
+width="76.8"
 rx="8"
 
 fill="#02569B"
@@ -124,7 +124,7 @@ font-family="Arial"
 font-size="18"
 fill="white">
 
-TypeScript - 6.7%
+TypeScript - 6.8%
 
 </text>
 
@@ -134,7 +134,7 @@ TypeScript - 6.7%
 x="230"
 y="252"
 height="16"
-width="26.8"
+width="27.2"
 rx="8"
 
 fill="#02569B"
