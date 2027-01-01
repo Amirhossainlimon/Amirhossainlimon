@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Amir Hossain Limon
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2500&pause=1000&color=00F7FF&center=true&vCenter=true&width=850&lines=👋+Hi,+I'm+Amir+Hossain+Limon;🚀+Flutter+Developer;📱+Mobile+App+Developer;💙+Dart+Developer;🔥+Firebase+Enthusiast;⚡+Building+Modern+Mobile+Apps" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=2500&pause=1000&color=00F7FF&center=true&vCenter=true&width=850&lines=Flutter+Developer+%F0%9F%93%B1;Python+Developer+%F0%9F%90%8D;Aspiring+AI+%2F+GenAI+Engineer+%F0%9F%A4%96;Building+Intelligent+Applications+%F0%9F%9A%80;Learning+%7C+Building+%7C+Growing"/>
 </p>
 
 <p align="center">
@@ -11,52 +11,54 @@
 
 ---
 
-<p align="center">
-  <img src="assets/profile-cartoon.png" width="320"/>
-</p>
-
 <h3 align="center">
-  🚀 Flutter Developer | 📱 Mobile App Developer | 🎓 CSE Student
+  🚀 Flutter Developer | 🐍 Python Learner | 🤖 Aspiring AI Engineer
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&duration=3000&pause=1000&color=02569B&center=true&vCenter=true&width=800&lines=Flutter+%7C+Dart+%7C+Firebase;REST+API+Integration;GetX+%26+Provider;Clean+%26+Responsive+UI;Turning+Ideas+Into+Apps+💡"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=19&duration=3000&pause=1000&color=00C8FF&center=true&vCenter=true&width=850&lines=Mobile+App+Development;Python+%26+Problem+Solving;Artificial+Intelligence+%26+Generative+AI;Building+Real-World+Software+Solutions"/>
 </p>
 
 ---
 
-# 🚀 About Me
+# 👨‍💻 About Me
 
-```dart
-class FlutterDeveloper {
+I'm a Computer Science & Engineering student and developer passionate about building useful software applications.
 
-  final String name = "Amir Hossain Limon";
+I started my development journey with Flutter and Dart, building mobile applications with Firebase, REST APIs, and modern UI architectures.
 
-  final String role = "Flutter Developer";
+Now, I'm expanding my skills into Python, Artificial Intelligence, and Generative AI, with the goal of becoming an AI Engineer.
 
-  final List<String> skills = [
-    "Flutter",
-    "Dart",
-    "Firebase",
-    "REST API",
-    "GetX",
-    "Provider",
-  ];
+- 🎓 CSE Student — Bangladesh University
+- 📱 Experienced with Flutter & Dart development
+- 🐍 Currently learning Python and Data Structures & Algorithms
+- 🤖 Exploring AI, Generative AI, and LLM-powered applications
+- 🔥 Interested in AI Agents, Automation, and Intelligent Systems
+- 💡 Building real-world projects and continuously improving my engineering skills
+- 🌍 Aspiring to work with international and remote engineering teams
 
-  final String passion =
-      "Building modern, beautiful and scalable mobile applications";
+**My philosophy:** Learn deeply, build consistently, and improve every day.
 
-  void goal() {
-    print("Keep Learning 🚀");
-    print("Keep Building 💻");
-    print("Keep Growing 🔥");
-  }
-}
-```
+---
+
+# 🚀 My Current Tech Journey — 2027
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=3500&pause=800&color=00C853&center=true&vCenter=true&width=750&lines=💡+Learning+Every+Day;🚀+Building+Real+World+Projects;📱+Focused+on+Flutter+Development;🔥+Turning+Ideas+into+Applications"/>
+  <img src="https://img.shields.io/badge/Focus-AI%20%26%20GenAI-8A2BE2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Learning-Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Development-Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
 </p>
+
+| Area | Current Focus |
+|---|---|
+| Mobile Development | Flutter, Dart, Firebase |
+| Programming | Python, Dart, Java, C, C++ |
+| Problem Solving | DSA, Algorithms, LeetCode |
+| Backend Development | REST APIs, FastAPI, SQL |
+| Artificial Intelligence | Machine Learning, Generative AI |
+| GenAI | LLMs, Prompt Engineering, AI Agents, RAG |
+| Databases | Firebase, MySQL, PostgreSQL |
+| Tools | Git, GitHub, VS Code, Postman |
 
 ---
 
@@ -65,142 +67,141 @@ class FlutterDeveloper {
 ### 📱 Mobile Development
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=flutter,dart,firebase,androidstudio&perline=4"/>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,androidstudio&perline=4"/>
 </p>
 
-### 💻 Programming Languages
+### 🐍 Programming Languages
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=c,cpp,java,dart&perline=4"/>
+  <img src="https://skillicons.dev/icons?i=python,dart,java,c,cpp&perline=5"/>
 </p>
 
-### 🌐 Web & API
+### 🤖 AI & Machine Learning — Exploring
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,postman&perline=3"/>
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch&perline=3"/>
 </p>
 
-### 🗄️ Database & Backend
+### 🌐 Backend & API Development
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=firebase,mysql&perline=2"/>
+  <img src="https://skillicons.dev/icons?i=fastapi,laravel,postman&perline=3"/>
 </p>
 
-### 🔧 Tools
+### 🗄️ Database
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&perline=4"/>
+  <img src="https://skillicons.dev/icons?i=firebase,mysql,postgres&perline=3"/>
+</p>
+
+### 🔧 Development Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,androidstudio&perline=5"/>
 </p>
 
 ---
 
-# ⚡ Frameworks & Technologies
+# 🌟 Featured Projects
+
+### 🤖 Zoya AI — Personal Voice Assistant
+
+A personal AI assistant designed around voice-first interaction.
+
+- Voice-based AI interaction
+- Gemini Live integration
+- English, Bangla, and Banglish interaction goals
+- Windows desktop automation through a local bridge
+- Application and system control
+- Exploring advanced AI assistant capabilities
+
+**Technologies:** Python, Gemini API, FastAPI, JavaScript
+
+### 🎓 EduNex — Smart Study Companion
+
+A study productivity web application designed to help students manage their academic activities.
+
+- Task Planner
+- Exam Planner
+- Study Sessions
+- Pomodoro Timer
+- Focus Mode
+- Academic productivity dashboard
+
+**Technologies:** Laravel, PHP, MySQL, Tailwind CSS
+
+🔗 [Live Demo](https://edunex-limon.onrender.com) | [GitHub Repository](https://github.com/Amirhossainlimon/EduNex)
+
+### 🛒 Trendify — E-Commerce Application
+
+A Flutter-based shopping application focused on modern UI and shopping workflows.
+
+- Authentication
+- Product browsing
+- Cart and checkout
+- Order management
+- REST API integration
+- Payment workflow concepts
+
+**Technologies:** Flutter, Dart, Firebase, GetX, Dio, Hive
+
+🔗 [GitHub Repository](https://github.com/Amirhossainlimon/trendify)
+
+### ✅ TaskFlow — Task Management Application
+
+A task management application with Firebase integration.
+
+- Firebase Authentication
+- Cloud Firestore
+- Real-time task management
+- CRUD operations
+- Notifications
+
+**Technologies:** Flutter, Dart, Firebase, Cloud Firestore
+
+🔗 [Project Demo](https://lnkd.in/p/gkrJcE4c)
+
+### 🌦️ Weather Application
+
+A weather application using REST API integration and JSON data processing.
+
+**Technologies:** Flutter, Dart, REST API
+
+---
+
+# 📚 Currently Learning
 
 <p align="center">
-
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
-
-<img src="https://img.shields.io/badge/REST%20API-02569B?style=for-the-badge&logo=fastapi&logoColor=white"/>
-
+  <img src="https://img.shields.io/badge/Python-Fundamentals%20%26%20Advanced-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/DSA-Problem%20Solving-008080?style=for-the-badge"/>
 </p>
 
-<p align="center">
-
-<img src="https://img.shields.io/badge/GetX-8A2BE2?style=for-the-badge&logo=flutter&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Provider-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-
-</p>
-
----
-
-# 📱 Featured Flutter Projects
-
-| 🚀 Project                 | 📝 Description                          |
-| -------------------------- | --------------------------------------- |
-| 🧮 **BMI Calculator**      | Flutter UI + BMI Calculation Logic      |
-| 💬 **Chat Application**    | Modern Real-Time Chat UI                |
-| 📝 **Flashcard Quiz App**  | Interactive Quiz & Learning App         |
-| 📖 **Quote Vault**         | Quote Management Application            |
-| ✈️ **Travel UI**           | Modern Responsive Travel Design         |
-| 🛒 **E-Commerce UI**       | Modern Shopping Application UI          |
-| 🌦️ **Weather App**        | Weather API + Location Integration      |
-| 🧑‍🎓 **Student Info App** | Flutter + Firebase/Firestore            |
-| 💰 **Expense Tracker**     | Expense Management & Data Visualization |
+- Python Fundamentals & Object-Oriented Programming
+- Data Structures & Algorithms
+- Problem Solving with Python
+- SQL & PostgreSQL
+- Backend Development with FastAPI
+- Mathematics for Machine Learning
+- Machine Learning & Deep Learning
+- Generative AI & Large Language Models
+- Retrieval-Augmented Generation (RAG)
+- AI Agents & Automation
 
 ---
 
-# 💻 Development Setup
-
-```yaml
-Mobile Development:
-  - Flutter
-  - Dart
-  - Firebase
-  - REST API
-
-State Management:
-  - GetX
-  - Provider
-
-IDE:
-  - Android Studio
-  - VS Code
-  - CodeBlocks
-
-Programming:
-  - Java
-  - C
-  - C++
-
-Tools:
-  - Git
-  - GitHub
-  - Postman
-  - Figma
-
-Database:
-  - MySQL
-  - Firebase Firestore
-```
-
----
 # 📊 GitHub Analytics
 
 <p align="center">
   <img src="https://ghstats.dev/api/card?username=Amirhossainlimon&theme=tokyonight" />
 </p>
 
-
-<h2>🔥 GitHub Streak</h2>
-
-<p align="center">
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=Amirhossainlimon&theme=tokyonight&hide_border=true"
-    alt="GitHub Streak"
-  />
-</p>
-
-
-# 🐍 Contribution Snake
+<h3 align="center">🔥 GitHub Streak</h3>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Amirhossainlimon/Amirhossainlimon/output/github-contribution-grid-snake.svg" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Amirhossainlimon&theme=tokyonight&hide_border=true"/>
 </p>
 
-
-
-
-
-# 📊 GitHub Profile Summary
+### 📈 Contribution Activity
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Amirhossainlimon&theme=tokyonight"/>
@@ -213,33 +214,41 @@ Database:
 
 ---
 
-# 🎯 2026 Goals
+# 🐍 Contribution Snake
 
 <p align="center">
-
-🚀 Master Flutter Development <br><br>
-🔥 Build Production-Level Applications <br><br>
-☁️ Improve Firebase & Backend Skills <br><br>
-🌐 Master REST API Integration <br><br>
-🧠 Improve Data Structures & Algorithms <br><br>
-💼 Become a Professional Mobile App Developer
-
+  <img src="https://raw.githubusercontent.com/Amirhossainlimon/Amirhossainlimon/output/github-contribution-grid-snake.svg" />
 </p>
+
+---
+
+# 🎯 My Goals for 2027
+
+- 🐍 Become proficient in Python programming
+- 🧠 Build strong Data Structures & Algorithms fundamentals
+- 💻 Improve problem-solving and software engineering skills
+- 🤖 Learn Machine Learning and Deep Learning
+- 🚀 Develop expertise in Generative AI and LLM applications
+- 🔥 Build advanced AI Agents and RAG-based applications
+- 🛠️ Develop and deploy production-ready AI applications
+- 📱 Continue improving Flutter development skills
+- 🌍 Prepare for international and remote AI engineering opportunities
+- 📂 Build a strong GitHub portfolio with meaningful projects
 
 ---
 
 # 🌐 Connect With Me
 
 <p align="center">
-
-<a href="https://github.com/Amirhossainlimon">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://amir-hossain-limon-16.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
+  <a href="https://github.com/Amirhossainlimon">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/amir-hossain-limon-7a1a01357">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://amir-hossain-limon-16.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=vercel&logoColor=white"/>
+  </a>
 </p>
 
 ---
@@ -247,23 +256,19 @@ Database:
 # 💡 Developer Quote
 
 <p align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Any%20fool%20can%20write%20code%20that%20a%20computer%20can%20understand.%20Good%20programmers%20write%20code%20that%20humans%20can%20understand.&author=Martin%20Fowler"/>
-
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
 </p>
 
 ---
 
 <p align="center">
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=⭐+Code+•+Create+•+Learn+•+Repeat+⭐;🚀+Build+Something+Amazing;💙+Keep+Learning+Keep+Growing"/>
-
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Code+%E2%80%A2+Learn+%E2%80%A2+Build+%E2%80%A2+Repeat;From+Mobile+Development+to+AI+Engineering;Building+Today%2C+Innovating+Tomorrow"/>
 </p>
 
 <h3 align="center">
-  Thanks for visiting my profile! 👋
+  🚀 Thanks for visiting my GitHub profile!
 </h3>
 
 <p align="center">
-  ⭐ If you like my projects, consider giving them a star!
+  ⭐ Explore my repositories and feel free to connect!
 </p>
