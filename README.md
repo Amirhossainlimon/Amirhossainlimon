@@ -1,348 +1,281 @@
-# 👋 Hi, I'm Amir Hossain Limon
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=100000&color=00F7FF&center=true&vCenter=true&repeat=false&width=850&height=60&lines=%F0%9F%91%8B+Hi%2C+I'm+Amir+Hossain+Limon" alt="Hi, I'm Amir Hossain Limon" />
+</p>
 
-<div align="center">
+<p align="center">
+  <img src="assets/profile-cartoon.png" width="180" alt="Amir Hossain Limon" />
+</p>
 
-<img src="assets/profile-cartoon.png" width="180" alt="Amir Hossain Limon" />
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=21&duration=2500&pause=1000&color=00C8FF&center=true&vCenter=true&width=850&height=45&lines=Flutter+Developer+%F0%9F%93%B1;Python+Developer+%F0%9F%90%8D;Aspiring+AI+%2F+GenAI+Engineer+%F0%9F%A4%96;Building+Intelligent+Applications+%F0%9F%9A%80;Learning+%7C+Building+%7C+Growing" alt="Developer role animation" />
+</p>
 
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=2500&pause=100000&color=8B5CF6&center=true&vCenter=true&repeat=false&width=650&height=55&lines=Amir+Hossain+Limon" alt="Amir Hossain Limon typing animation" />
-
-### Flutter Developer | Python Developer | Aspiring AI Engineer
-
-**Building Mobile Applications • Exploring AI • Creating Intelligent Solutions**
-
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Amirhossainlimon)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amir-hossain-limon-7a1a01357)
-[![Portfolio](https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://amir-hossain-limon-16.vercel.app/)
-
-![Profile Views](https://komarev.com/ghpvc/?username=Amirhossainlimon&color=8B5CF6&style=flat-square&label=PROFILE+VIEWS)
-
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Amirhossainlimon&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/Amirhossainlimon?label=Followers&style=for-the-badge&color=02569B" alt="GitHub followers" />
+</p>
 
 ---
 
-## 🚀 About Me
+<h3 align="center">
+  🚀 Flutter Developer | 🐍 Python Learner | 🤖 Aspiring AI Engineer
+</h3>
 
-I'm a Computer Science and Engineering student passionate about software development, problem-solving, and emerging technologies.
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=18&duration=3000&pause=1200&color=8B5CF6&center=true&vCenter=true&width=850&lines=Mobile+Application+Development;Python+%26+Problem+Solving;Artificial+Intelligence+%26+Generative+AI;Building+Real-World+Software+Solutions" alt="Learning focus animation" />
+</p>
 
-- 🎓 Studying Computer Science & Engineering.
-- 📱 Background in Flutter and mobile application development.
-- 🐍 Currently strengthening my Python programming skills.
-- 🧠 Exploring Machine Learning, Deep Learning, and Generative AI.
-- ⚙️ Interested in Backend Engineering, APIs, and intelligent systems.
-- 🌍 Aspiring to work as an AI / GenAI Engineer in the global tech industry.
+---
+---
 
-**My 2027 Mission:** Strengthen my engineering fundamentals, build real-world projects, and grow into an AI Engineer.
+# 👨‍💻 About Me
+
+I'm a Computer Science & Engineering student and developer passionate about building useful software applications.
+
+I started my development journey with Flutter and Dart, building mobile applications with Firebase, REST APIs, and modern UI architectures.
+
+Now, I'm expanding my skills into Python, Artificial Intelligence, and Generative AI, with the goal of becoming an AI Engineer.
+
+- 🎓 CSE Student — Bangladesh University
+- 📱 Experienced with Flutter & Dart development
+- 🐍 Currently learning Python and Data Structures & Algorithms
+- 🤖 Exploring AI, Generative AI, and LLM-powered applications
+- 🔥 Interested in AI Agents, Automation, and Intelligent Systems
+- 💡 Building real-world projects and continuously improving my engineering skills
+- 🌍 Aspiring to work with international and remote engineering teams
+
+**My philosophy:** Learn deeply, build consistently, and improve every day.
 
 ---
 
-## 🛠️ Tech Stack & Tools
+# 🚀 My Current Tech Journey — 2027
 
-<div align="center">
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-AI%20%26%20GenAI-8A2BE2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Learning-Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Development-Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
+</p>
 
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=python,dart,java,cpp,c" alt="Programming Languages" />
-
-### Development & Backend
-
-<img src="https://skillicons.dev/icons?i=flutter,firebase,django,fastapi,laravel" alt="Development Technologies" />
-
-### Database & Developer Tools
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,git,github,vscode,androidstudio,postman,figma" alt="Database and Developer Tools" />
-
-### AI & Machine Learning — Currently Exploring
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow" alt="AI and Machine Learning" />
-
-</div>
-
----
-
-# 🎯 My 2027 Learning Roadmap
-
-My learning journey is organized into seven milestones, progressing from Python fundamentals to AI engineering, intelligent agents, backend development, and production deployment.
-
-## 🐍 Milestone 1 — Python Fundamentals
-
-- [ ] Environment Setup
-- [ ] Data Types
-- [ ] Variables & Constants
-- [ ] Type Conversion
-- [ ] Input/Output Operations
-- [ ] Operators
-- [ ] Conditional Statements (if-else)
-- [ ] Loops (for, while)
-- [ ] Functions
-- [ ] Lambda Functions
-- [ ] List Comprehension
-- [ ] String Manipulation
-- [ ] List
-- [ ] Tuple
-- [ ] Dictionary
-- [ ] Set
-- [ ] Exception Handling
-- [ ] File Handling
-- [ ] Module & Package
-- [ ] Virtual Environment
-- [ ] pip & Dependency Management
-
-## 🏗️ Milestone 2 — Python Object-Oriented Programming
-
-- [ ] Class & Object
-- [ ] Constructor (`__init__`)
-- [ ] Instance & Class Variables
-- [ ] Methods (Instance, Class, Static)
-- [ ] Encapsulation
-- [ ] Inheritance
-- [ ] Polymorphism
-- [ ] Abstraction
-- [ ] Magic Methods (`__str__`, `__repr__`)
-- [ ] Object-Oriented Design Practice
-
-## 🗄️ Milestone 3 — Database Management System & SQL
-
-- [ ] Introduction to DBMS
-- [ ] Relational Database Concepts
-- [ ] Primary Key & Foreign Key
-- [ ] Normalization
-- [ ] ER Diagram
-- [ ] SQL Basics
-- [ ] CREATE TABLE
-- [ ] INSERT, SELECT, UPDATE, DELETE
-- [ ] WHERE Clause
-- [ ] ORDER BY
-- [ ] GROUP BY
-- [ ] HAVING
-- [ ] JOINS (INNER, LEFT, RIGHT, FULL)
-- [ ] Subqueries
-- [ ] Indexes
-- [ ] Views
-- [ ] Transactions
-- [ ] ACID Properties
-- [ ] Constraints
-- [ ] PostgreSQL Setup
-- [ ] Connecting Database with Python
-
-## 🌐 Milestone 4 — Django with REST API
-
-### Django Fundamentals
-
-- [ ] Introduction to Django
-- [ ] Project & App Structure
-- [ ] URL Routing
-- [ ] Views
-- [ ] Templates
-- [ ] Models
-- [ ] Migrations
-- [ ] Admin Panel
-- [ ] Static & Media Files
-- [ ] Form Handling
-- [ ] User Authentication
-- [ ] Class-Based Views
-- [ ] Custom User Model
-- [ ] Django Signals
-
-### Django REST Framework (DRF)
-
-- [ ] Introduction to DRF
-- [ ] Serializer
-- [ ] ModelSerializer
-- [ ] APIView
-- [ ] GenericAPIView
-- [ ] ViewSet
-- [ ] Router
-- [ ] Request & Response
-- [ ] CRUD Operations
-- [ ] Authentication & Permissions
-- [ ] JWT Authentication
-- [ ] Pagination
-- [ ] Filtering & Searching
-- [ ] Throttling
-- [ ] Versioning
-- [ ] Caching
-- [ ] File Upload API
-- [ ] Nested Serializer
-- [ ] DRF with PostgreSQL
-- [ ] API Testing with Postman & Swagger
-
-## ⚡ Milestone 5 — FastAPI
-
-- [ ] Introduction to FastAPI
-- [ ] Installation & Project Structure
-- [ ] Path Parameters & Query Parameters
-- [ ] Request Body & Pydantic Models
-- [ ] Data Validation
-- [ ] CRUD Operations
-- [ ] Dependency Injection
-- [ ] Response Models
-- [ ] Handling Errors & Exceptions
-- [ ] Authentication & Authorization
-- [ ] JWT Token Implementation
-- [ ] FastAPI with PostgreSQL
-- [ ] Async & Await Basics
-- [ ] Using SQLAlchemy with FastAPI
-- [ ] File Upload & Download
-- [ ] Background Tasks
-- [ ] Middleware
-- [ ] FastAPI with Frontend (CORS)
-- [ ] Testing with Pytest
-- [ ] Automatic Docs (Swagger & ReDoc)
-
-## 🤖 Milestone 6 — Machine Learning and AI Agent Development
-
-### Data Processing & Analysis
-
-- [ ] NumPy
-- [ ] Pandas
-- [ ] Matplotlib
-- [ ] Data Processing & Analysis
-- [ ] Vectorization Techniques
-
-### Machine Learning with Scikit-learn
-
-- [ ] Linear Regression
-- [ ] Logistic Regression
-- [ ] Naive Bayes
-- [ ] Support Vector Machine (SVM)
-- [ ] Decision Tree
-- [ ] Random Forest
-- [ ] Topic Modeling
-- [ ] Clustering
-
-### Deep Learning with PyTorch / TensorFlow
-
-- [ ] Introduction to Deep Learning
-- [ ] Convolutional Neural Networks (CNN)
-- [ ] Long Short-Term Memory (LSTM)
-- [ ] Autoencoders
-- [ ] Transformers
-- [ ] Deep Learning Model Implementation
-
-### LLM & AI Agent Development
-
-- [ ] LLM Prompting & Agentic Mindset
-- [ ] Tools, APIs & Practical Agents
-- [ ] Memory & Knowledge Base
-- [ ] Multi-Step & Multi-Agent Systems
-- [ ] MCP Server & External Tool Integration
-
-## ☁️ Milestone 7 — AI + Backend + Deployment
-
-### Model Deployment
-
-- [ ] Introduction to Model Deployment
-- [ ] Saving & Loading Models (Pickle / Joblib)
-- [ ] Model Inference Script
-- [ ] Creating REST API with FastAPI / DRF
-
-### Docker & Containerization
-
-- [ ] Docker Basics for AI Projects
-- [ ] Dockerizing ML/DL Applications
-- [ ] Creating Dockerfile & .dockerignore
-- [ ] Testing Locally with Docker
-
-### Cloud Deployment
-
-- [ ] Introduction to Cloud Deployment
-- [ ] Environment Setup on EC2
-- [ ] Serving Models with Gunicorn & Nginx
-- [ ] Setting up HTTPS with SSL
-- [ ] Postman & Swagger for API Testing
-
-### Production & Engineering Practices
-
-- [ ] Model Versioning
-- [ ] Monitoring & Logging
-- [ ] CI/CD Basics for AI Projects
-
----
-
-## 💡 2027 Project Goals
-
-Turning knowledge into practical engineering experience through real-world projects.
-
-| Project | Focus Area |
+| Area | Current Focus |
 |---|---|
-| Recommendation Engine | Machine Learning |
-| AI Agent Chatbot | LLM & Agent Development |
-| Intelligent Vision Security System | Computer Vision |
-| NLP Application | Natural Language Processing |
-| AI-powered REST API | Backend & AI Integration |
-| End-to-End AI Application | Deployment & Production |
+| Mobile Development | Flutter, Dart, Firebase |
+| Programming | Python, Dart, Java, C, C++ |
+| Problem Solving | DSA, Algorithms, LeetCode |
+| Backend Development | REST APIs, FastAPI, SQL |
+| Artificial Intelligence | Machine Learning, Generative AI |
+| GenAI | LLMs, Prompt Engineering, AI Agents, RAG |
+| Databases | Firebase, MySQL, PostgreSQL |
+| Tools | Git, GitHub, VS Code, Postman |
 
 ---
 
-## 🚀 Featured Projects
+# 🛠️ Tech Stack
 
-### 🤖 Zoya AI — Voice-First Personal AI Assistant
+### 📱 Mobile Development
 
-A personal AI assistant project focused on natural voice interaction and smart PC automation.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,androidstudio&perline=4"/>
+</p>
 
-- Gemini Live integration.
-- Voice-first assistant experience.
-- Bangla and English communication.
-- Windows automation using a FastAPI bridge.
+### 🐍 Programming Languages
 
-*Currently developing and expanding its capabilities.*
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,dart,java,c,cpp&perline=5"/>
+</p>
+
+### 🤖 AI & Machine Learning — Exploring
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch&perline=3"/>
+</p>
+
+### 🌐 Backend & API Development
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=fastapi,laravel,postman&perline=3"/>
+</p>
+
+### 🗄️ Database
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=firebase,mysql,postgres&perline=3"/>
+</p>
+
+### 🔧 Development Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,androidstudio&perline=5"/>
+</p>
+
+---
+
+# 🌟 Featured Projects
+
+### 🤖 Zoya AI — Personal Voice Assistant
+
+A personal AI assistant designed around voice-first interaction.
+
+- Voice-based AI interaction
+- Gemini Live integration
+- English, Bangla, and Banglish interaction goals
+- Windows desktop automation through a local bridge
+- Application and system control
+- Exploring advanced AI assistant capabilities
+
+**Technologies:** Python, Gemini API, FastAPI, JavaScript
 
 ### 🎓 EduNex — Smart Study Companion
 
-A web-based academic productivity platform designed to help students manage their studies.
+A study productivity web application designed to help students manage their academic activities.
 
-- Task Planner & Exam Planner.
-- Study Sessions & Pomodoro.
-- Focus Mode and productivity tracking.
+- Task Planner
+- Exam Planner
+- Study Sessions
+- Pomodoro Timer
+- Focus Mode
+- Academic productivity dashboard
 
-🔗 [Live Demo](https://edunex-limon.onrender.com) · [GitHub Repository](https://github.com/Amirhossainlimon/EduNex)
+**Technologies:** Laravel, PHP, MySQL, Tailwind CSS
 
-### 🛍️ Trendify — E-commerce Mobile Application
+🔗 [Live Demo](https://edunex-limon.onrender.com) | [GitHub Repository](https://github.com/Amirhossainlimon/EduNex)
 
-A Flutter-based e-commerce application.
+### 🛒 Trendify — E-Commerce Application
 
-- Authentication and product browsing.
-- Cart, checkout and order management.
-- Firebase and REST API integration.
+A Flutter-based shopping application focused on modern UI and shopping workflows.
+
+- Authentication
+- Product browsing
+- Cart and checkout
+- Order management
+- REST API integration
+- Payment workflow concepts
+
+**Technologies:** Flutter, Dart, Firebase, GetX, Dio, Hive
 
 🔗 [GitHub Repository](https://github.com/Amirhossainlimon/trendify)
 
 ### ✅ TaskFlow — Task Management Application
 
-A Flutter and Firebase-based task management application.
+A task management application with Firebase integration.
 
-- Firebase Authentication.
-- Cloud Firestore integration.
-- Real-time task management.
+- Firebase Authentication
+- Cloud Firestore
+- Real-time task management
+- CRUD operations
+- Notifications
 
-🔗 [Live Demo](https://lnkd.in/p/gkrJcE4c)
+**Technologies:** Flutter, Dart, Firebase, Cloud Firestore
+
+🔗 [Project Demo](https://lnkd.in/p/gkrJcE4c)
+
+### 🌦️ Weather Application
+
+A weather application using REST API integration and JSON data processing.
+
+**Technologies:** Flutter, Dart, REST API
 
 ---
 
-## 🐍 GitHub Contribution Activity
+# 📚 Currently Learning
 
-<div align="center">
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-Fundamentals%20%26%20Advanced-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/DSA-Problem%20Solving-008080?style=for-the-badge"/>
+</p>
 
-<img src="https://raw.githubusercontent.com/Amirhossainlimon/Amirhossainlimon/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake Animation" />
-
-</div>
+- Python Fundamentals & Object-Oriented Programming
+- Data Structures & Algorithms
+- Problem Solving with Python
+- SQL & PostgreSQL
+- Backend Development with FastAPI
+- Mathematics for Machine Learning
+- Machine Learning & Deep Learning
+- Generative AI & Large Language Models
+- Retrieval-Augmented Generation (RAG)
+- AI Agents & Automation
 
 ---
 
-## 🤝 Let's Connect
+# 📊 GitHub Analytics
 
-<div align="center">
+<p align="center">
+  <img src="https://ghstats.dev/api/card?username=Amirhossainlimon&theme=tokyonight" />
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Amirhossainlimon)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amir-hossain-limon-7a1a01357)
-[![Portfolio](https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://amir-hossain-limon-16.vercel.app/)
+<h3 align="center">🔥 GitHub Streak</h3>
 
-### 💜 Keep Learning. Keep Building. Keep Growing.
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Amirhossainlimon&theme=tokyonight&hide_border=true"/>
+</p>
 
-*"Great things are built one line of code at a time."*
+### 📈 Contribution Activity
 
-</div>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Amirhossainlimon&theme=tokyonight"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Amirhossainlimon&theme=tokyonight"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Amirhossainlimon&theme=tokyonight"/>
+</p>
+
+---
+
+# 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Amirhossainlimon/Amirhossainlimon/output/github-contribution-grid-snake.svg" />
+</p>
+
+---
+
+# 🎯 My Goals for 2027
+
+- 🐍 Become proficient in Python programming
+- 🧠 Build strong Data Structures & Algorithms fundamentals
+- 💻 Improve problem-solving and software engineering skills
+- 🤖 Learn Machine Learning and Deep Learning
+- 🚀 Develop expertise in Generative AI and LLM applications
+- 🔥 Build advanced AI Agents and RAG-based applications
+- 🛠️ Develop and deploy production-ready AI applications
+- 📱 Continue improving Flutter development skills
+- 🌍 Prepare for international and remote AI engineering opportunities
+- 📂 Build a strong GitHub portfolio with meaningful projects
+
+---
+
+# 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/Amirhossainlimon">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/amir-hossain-limon-7a1a01357">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://amir-hossain-limon-16.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=vercel&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+# 💡 Developer Quote
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Code+%E2%80%A2+Learn+%E2%80%A2+Build+%E2%80%A2+Repeat;From+Mobile+Development+to+AI+Engineering;Building+Today%2C+Innovating+Tomorrow"/>
+</p>
+
+<h3 align="center">
+  🚀 Thanks for visiting my GitHub profile!
+</h3>
+
+<p align="center">
+  ⭐ Explore my repositories and feel free to connect!
+</p>
